@@ -1,0 +1,30 @@
+title: Windows Defender Threat Detection Disabled
+id: 12345678-90ab-cdef-1234-567890abcdef
+status: stable
+description: Detects when Windows Defender threat detection components are disabled.
+author: Vedant Deshpande
+date: 2025/10/14
+logsource:
+    product: windows
+    service: windefend
+detection:
+    selection:
+        EventID:
+            - 5001
+            - 5010
+            - 5012
+            - 5101
+            - 5007
+    condition: selection
+level: high
+tags:
+    - attack.defense_evasion
+    - attack.t1562.001
+
+
+    
+# ajoy_p21@ce.vjti.ac.in
+
+
+
+
